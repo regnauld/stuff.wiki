@@ -15,7 +15,11 @@
 * TeemIP - http://www.combodo.com/teemip-194 (2015-03), part of iTop or alone
 
     - request management w/portal systen for requestors
-    - DNS
+
+Not yet reviewed:
+
+* NIPAP - http://spritelink.github.io/NIPAP/
+
     - extensible
 
 * Subnetsmgt http://sourceforge.net/projects/subnetsmngr/ - 2013-05
