@@ -15,11 +15,7 @@
 * TeemIP - http://www.combodo.com/teemip-194 (2015-03), part of iTop or alone
 
     - request management w/portal systen for requestors
-
-Not yet reviewed:
-
-* NIPAP - http://spritelink.github.io/NIPAP/
-
+    - DNS
     - extensible
 
 * Subnetsmgt http://sourceforge.net/projects/subnetsmngr/ - 2013-05
@@ -38,6 +34,12 @@ Not yet reviewed:
     DHCP/DNS integration
     VLAN maanagement
     Generate traffic graphs
+
+* NSOT - Network Source of Truth - https://github.com/dropbox/nsot - 2017-03
+
+    (not tested)
+    IPAM
+    Inventory DB
 
 ## Inventory management / CMDB (possibly including IPAM)
 
@@ -129,5 +131,9 @@ Others:
 
     - dead ?
     - v6 support added later
+    
+* NIPAP https://spritelink.github.io/NIPAP/
 
-* NIPAP - http://spritelink.github.io/NIPAP/
+* Snipe-IT https://snipeitapp.com/
+
+doc source: https://gist.github.com/regnauld/63866f968d6cf55f29845a6d896b5b65
