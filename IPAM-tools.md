@@ -6,7 +6,7 @@
 
     - IPAM only, v4/v6, multiple POPs, uses templates, space visualization
 
-* GestioIP  http://haci.larsux.de/ - 2016-02
+* GestioIP  https://www.gestioip.net/ - 2016-02
 
     - IPAM w/ VLAN management, subnet disco. via SNMP, space visualization
     - BIND zone file gnerator fwd/ptr
